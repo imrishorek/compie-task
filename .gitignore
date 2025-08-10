@@ -1,0 +1,32 @@
+﻿# Secrets / keys
+*.pem
+*.key
+*.pfx
+*.crt
+*credentials*.csv
+*accessKey*.csv
+*.env
+.env.*
+*.tfvars
+*.tfvars.json
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Logs / OS junk
+*.log
+.DS_Store
+Thumbs.db
